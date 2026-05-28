@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(dir \"E:\\\\Skripsi\\\\Draft\\\\HangeulVR2026\\\\Assets\\\\StreamingAssets\\\\vosk-model-ko\" /b)"
+    ]
+  }
+}
